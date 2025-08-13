@@ -1,0 +1,12 @@
+{
+  "id": "456e7890-e12b-34c5-a678-901234567890",
+  "account_id": "123e4567-e89b-12d3-a456-426614174000",
+  "amount": "100.00",
+  "type": "DEBITO",
+  "metadata": {
+    "channel": "mobile",
+    "location": "BR",
+    "test": true
+  },
+  "timestamp": "2024-01-01T12:00:00Z"
+}
